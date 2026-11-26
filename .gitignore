@@ -1,0 +1,3 @@
+# never commit private keys or signing tokens
+*.key
+opensighub/

@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ns0:RootFileSystem xmlns:ns0="https://www.linutronix.de/projects/Elbe"
+                    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                    revision="6"
+                    xsi:schemaLocation="https://www.linutronix.de/projects/Elbe dbsfed.xsd">
+	<project>
+		<name>IGLOS Tutorial</name>
+		<version>13.8.1</version>
+		<description>IGLOS Tutorial for Raspberry Pi</description>
+		<buildtype>aarch64</buildtype>
+		<mirror>
+			<primary_host>deb.debian.org</primary_host>
+			<primary_path>/debian</primary_path>
+			<primary_proto>https</primary_proto>
+			<url-list>
+				<url>
+					<binary>http://security.debian.org/debian-security/ trixie-security main</binary>
+				</url>
+				<url>
+					<binary>https://deb.debian.org/debian/ trixie-updates main</binary>
+				</url>
+			</url-list>
+		</mirror>
+		<suite>trixie</suite>
+	</project>
+	<target>
+                <debootstrap>
+                        <type>base-image</type>
+                        <include>ca-certificates</include>
+                </debootstrap>
+	</target>
+</ns0:RootFileSystem>
