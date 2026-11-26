@@ -19,3 +19,4 @@ Never commit private keys or the `opensighub/` directory.
 ## Contents
 
 - `plain.xml`: the tutorial image without extensions
+- `webapp.xml`: the tutorial image with a web application
