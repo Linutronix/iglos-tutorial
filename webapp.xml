@@ -28,5 +28,10 @@
                         <type>base-image</type>
                         <include>ca-certificates</include>
                 </debootstrap>
+		<pkg-list>
+			<pkg>python3-fastapi</pkg>
+			<pkg>python3-hypercorn</pkg>
+		</pkg-list>
 	</target>
+	<archivedir>webapp-archive</archivedir>
 </ns0:RootFileSystem>
