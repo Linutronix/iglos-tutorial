@@ -32,6 +32,9 @@
 			<pkg>python3-fastapi</pkg>
 			<pkg>python3-hypercorn</pkg>
 		</pkg-list>
+		<finetuning>
+			<command>systemctl enable webui</command>
+		</finetuning>
 	</target>
 	<archivedir>webapp-archive</archivedir>
 </ns0:RootFileSystem>
