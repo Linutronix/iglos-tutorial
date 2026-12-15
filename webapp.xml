@@ -34,6 +34,7 @@
 			<pkg>python3-hypercorn</pkg>
 		</pkg-list>
 		<finetuning>
+			<adduser shell="/bin/bash" passwd="iglos">iglos</adduser>
 			<command>systemctl enable webui</command>
 		</finetuning>
 	</target>

@@ -29,5 +29,8 @@
                         <include>ca-certificates</include>
                 </debootstrap>
 		<passwd>iglos</passwd>
+		<finetuning>
+			<adduser shell="/bin/bash" passwd="iglos">iglos</adduser>
+		</finetuning>
 	</target>
 </ns0:RootFileSystem>
