@@ -28,6 +28,7 @@
                         <type>base-image</type>
                         <include>ca-certificates</include>
                 </debootstrap>
+		<passwd>iglos</passwd>
 		<pkg-list>
 			<pkg>python3-fastapi</pkg>
 			<pkg>python3-hypercorn</pkg>

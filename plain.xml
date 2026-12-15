@@ -28,5 +28,6 @@
                         <type>base-image</type>
                         <include>ca-certificates</include>
                 </debootstrap>
+		<passwd>iglos</passwd>
 	</target>
 </ns0:RootFileSystem>
